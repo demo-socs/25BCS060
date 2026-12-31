@@ -1,0 +1,2 @@
+# 25BCS060
+Student repository - LALITH PRANAV K - 25BCS060
